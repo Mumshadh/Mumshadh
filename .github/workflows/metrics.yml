@@ -36,7 +36,8 @@ jobs:
           committer_token: ${{ github.token }}
           user: Mumshadh
           filename: metrics.svg
-          use_prebuilt_image: no
+          # Keep action code pinned; upstream selects its supported GHCR image tag.
+          use_prebuilt_image: yes
           output_condition: data-changed
           base: header, activity
           plugin_languages: no

@@ -1,4 +1,4 @@
-﻿Phase 2 operational notes
+Phase 2 operational notes
 
 Configure METRICS_REPOSITORIES as an Actions repository secret containing a JSON
 array of the four intended owner/repository identifiers. Do not put that array in
@@ -23,9 +23,30 @@ publication of this aggregate is intentional.
 The built-in GITHUB_TOKEN commits generated files. The fine-grained token exists
 only in the Python step environment. Redirects are rejected to prevent forwarding
 credentials. No source code is downloaded. Metrics uses the existing classic token
-and its separate built-in committer token. Its action is pinned and built from source
-instead of using a mutable prebuilt image; transitive image/build dependencies remain
-an upstream supply-chain limitation.
+and its separate built-in committer token. Its action code remains pinned to commit
+65836723097537a54cd8eb90f61839426b4266b6, with use_prebuilt_image: yes.
+The earlier working workflow used lowlighter/metrics@latest with the default
+prebuilt setting. Phase 2 explicitly disabled that setting, forcing the failing
+Docker source build. The exact failing dependency within the combined RUN command
+has not been established.
+
+The pinned upstream composite action supports GHCR images, but derives a mutable
+major/minor image tag from package.json and exposes no image digest override.
+An immutable prebuilt digest was not established; retaining the action SHA and
+enabling its supported image path is the smallest correction. The image tag remains
+a supply-chain trust trade-off. If pulling fails, upstream falls back to a source
+build, which may still fail. No permissions or secrets were changed.
+
+Language generation and its changed-only commit precede Metrics in the same job.
+The pinned Metrics action is composite, so image setup runs at its step, after the
+language commit. A Metrics failure leaves that commit intact and the job visibly
+failed. Metrics is attempted even after a language failure unless cancelled.
+The shared concurrency group serializes runs; Metrics uses its own built-in-token
+commit after the language push. External human pushes can still cause a rejected
+push; the workflow does not force-push. A build/pull failure occurs before rendering
+and cannot replace the previous metrics.svg. Language output retains atomic writes.
+Hosted verification must confirm a successful prebuilt pull, rendering and Metrics
+changed-only commits; no hosted execution was triggered during this correction.
 
 Local verification: python -m unittest discover -s tests -v (synthetic fixtures only).
 No synthetic languages.svg is checked in. The README language image will resolve
