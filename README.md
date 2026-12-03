@@ -77,8 +77,6 @@ Native Android applications, secure backend integration and relational databases
 
 <img src="languages.svg" alt="Detected source-code composition across selected repositories; not programming proficiency" width="640" />
 
-Language statistics aggregate detected source-code bytes across selected repositories. They describe composition, not programming proficiency or individual authorship.
-
 ## Get in touch
 
 For software engineering internship opportunities of **six months or longer**, contact me by [email](mailto:jmmumshadhdeenoori@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mumshadh-deenoori-a26651315/). You can also explore my [portfolio](https://mumshadh.github.io/mumshadh-portfolio/) and [public CV](https://mumshadh.github.io/mumshadh-portfolio/Mumshadh_Deenoori_Master_CV.pdf).

@@ -23,7 +23,7 @@ class LanguagesTests(unittest.TestCase):
         self.assertEqual(len(segments), 9)
         self.assertAlmostEqual(float(segments[-1].attrib['width']), 592 * 10 / 78)
         self.assertIn('prefers-color-scheme:dark', svg)
-        self.assertIn('not programming proficiency', svg)
+        self.assertIn('Language distribution across selected repositories.', svg)
 
     def test_aggregation(self):
         self.assertEqual(aggregate([{'Java': 2}, {}, {'Java': 3, 'Python': 5}]), {'Java': 5, 'Python': 5})

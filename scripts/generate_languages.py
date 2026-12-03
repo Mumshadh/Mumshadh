@@ -70,7 +70,7 @@ def render(totals):
     data = rows(totals)
     height = 174 + 32 * len(data)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{height}" viewBox="0 0 640 {height}" role="img" aria-labelledby="title desc">',
-        '<title id="title">Detected source-code composition</title><desc id="desc">Aggregate language byte counts across selected repositories, not programming proficiency.</desc>',
+        '<title id="title">Detected source-code composition</title><desc id="desc">Language distribution across selected repositories.</desc>',
         '<style>text{font-family:system-ui,sans-serif;fill:#19191f;font-size:15px}.card{fill:#f5f3ef;stroke:#cbc5d2}.note{font-size:12px}.heading{fill:#5b35b1;font-size:21px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f5f1f8}.card{fill:#101014;stroke:#3d3053}.heading{fill:#bda5ff}}</style>',
         f'<rect class="card" x="1" y="1" width="638" height="{height-2}" rx="12"/>',
         '<text class="heading" x="24" y="37">Source-code composition</text>']
@@ -85,7 +85,7 @@ def render(totals):
         y = 108 + i * 32
         label = '&lt;0.1' if percent == 0 else f'{percent:.1f}'
         parts.append(f'<circle cx="30" cy="{y-5}" r="6" fill="{COLORS.get(name, "#a78bfa")}"/><text x="48" y="{y}">{escape(name)}</text><text x="610" y="{y}" text-anchor="end">{label}%</text>')
-    parts.append(f'<text x="24" y="{height-28}" class="note">Detected source-code composition, not programming proficiency.</text></svg>')
+    parts.append(f'<text x="24" y="{height-28}" class="note">Language distribution across selected repositories.</text></svg>')
     return '\n'.join(parts) + '\n'
 
 def generate(destination, selection, token, getter=fetch):
