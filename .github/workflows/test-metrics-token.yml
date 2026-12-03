@@ -1,0 +1,27 @@
+name: Test Metrics Read Token
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  test-token:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify repository language access
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_READ_TOKEN }}
+        shell: bash
+        run: |
+          for repo in CrewConnect Mini-Mates mumshadh-portfolio Mumshadh; do
+            if gh api "repos/Mumshadh/$repo/languages" > /dev/null; then
+              echo "Repository language access: PASS"
+            else
+              echo "Repository language access: FAIL"
+              exit 1
+            fi
+          done
+
+          echo "All repository language access checks passed."
