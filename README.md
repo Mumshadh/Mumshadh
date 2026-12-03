@@ -71,6 +71,8 @@ The Open University of Sri Lanka
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Mumshadh/Mumshadh/main/metrics.svg" alt="GitHub Metrics" width="75%" />
+  <br />
+  <img src="languages.svg" alt="Detected source-code composition across selected repositories, not programming proficiency" width="75%" />
 </div>
 
 ---

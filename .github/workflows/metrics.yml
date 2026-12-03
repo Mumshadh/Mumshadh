@@ -1,28 +1,46 @@
-
-name: GitHub Profile Metrics
-
+name: GitHub Profile Statistics
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: '0 0 * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
+concurrency:
+  group: profile-statistics
+  cancel-in-progress: false
 jobs:
-  github-metrics:
+  statistics:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
     runs-on: ubuntu-latest
-
     steps:
-      - name: Generate GitHub Profile Metrics
-        uses: lowlighter/metrics@latest
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Generate language statistics
+        env:
+          METRICS_READ_TOKEN: ${{ secrets.METRICS_READ_TOKEN }}
+          METRICS_REPOSITORIES: ${{ secrets.METRICS_REPOSITORIES }}
+        run: python3 scripts/generate_languages.py
+      - name: Commit changed language statistics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- languages.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update aggregate language statistics'
+            git push
+          fi
+      - name: Generate public activity statistics
+        if: ${{ !cancelled() }}
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # pinned latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
           user: Mumshadh
           filename: metrics.svg
-
-          base: header, activity, community, repositories, metadata
-
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_details: percentage
+          use_prebuilt_image: no
+          output_condition: data-changed
+          base: header, activity
+          plugin_languages: no
+          config_animations: no
+          config_timezone: Asia/Colombo
+          extras_css: |
+            h1, h2, h3 { color: #a78bfa !important; }

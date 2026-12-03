@@ -1,0 +1,37 @@
+﻿Phase 2 operational notes
+
+Configure METRICS_REPOSITORIES as an Actions repository secret containing a JSON
+array of the four intended owner/repository identifiers. Do not put that array in
+source control, issue comments, or logs. Keep METRICS_READ_TOKEN restricted to the
+already approved repositories with Metadata read-only. METRICS_TOKEN is unchanged.
+
+The daily (00:00 UTC) and manual workflow runs on the default branch. One shared
+concurrency group serializes both generators. Python reads only /languages API
+responses, validates all responses, aggregates byte counts, and atomically replaces
+languages.svg only after complete success. Empty individual repositories are allowed;
+an empty aggregate fails. Failures have generic diagnostics and preserve the old SVG.
+No retries are attempted on rate limits; the next scheduled/manual run can recover.
+
+The top eight languages appear individually; additional languages form Other.
+Percentages use largest-remainder rounding to tenths totaling 100%. Tiny nonzero
+shares display <0.1%. Unknown languages receive a purple fallback colour. Composition
+is byte-weighted across selected repositories, includes all detected contributors,
+and is neither proficiency nor personal authorship. GitHub detection and API caching
+can delay changes. Aggregate language names may reveal technologies used privately;
+publication of this aggregate is intentional.
+
+The built-in GITHUB_TOKEN commits generated files. The fine-grained token exists
+only in the Python step environment. Redirects are rejected to prevent forwarding
+credentials. No source code is downloaded. Metrics uses the existing classic token
+and its separate built-in committer token. Its action is pinned and built from source
+instead of using a mutable prebuilt image; transitive image/build dependencies remain
+an upstream supply-chain limitation.
+
+Local verification: python -m unittest discover -s tests -v (synthetic fixtures only).
+No synthetic languages.svg is checked in. The README language image will resolve
+only after the first successful hosted run. Existing metrics.svg remains unchanged
+until regeneration. Hosted checks: configure the selection secret, approve/publish
+these changes, then manually run the workflow and inspect aggregate rendering in
+both GitHub themes, changed-only commits, scheduled execution, and Metrics output.
+A failed first language run deliberately leaves the image absent. Branch protection
+or restricted Actions write permissions may require repository configuration.
