@@ -1,14 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="370" viewBox="0 0 640 370" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-labelledby="title desc">
 <title id="title">Detected source-code composition</title><desc id="desc">Language distribution across selected repositories.</desc>
-<style>text{font-family:system-ui,sans-serif;fill:#24292f;font-size:14px}.card{fill:#ffffff;stroke:#8250df}.heading{fill:#6e40c9;font-size:21px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.card{fill:#0d1117;stroke:#a78bfa}.heading{fill:#c4b5fd}}</style>
-<rect class="card" x="1" y="1" width="638" height="368" rx="12"/>
+<style>text{font-family:system-ui,sans-serif;fill:#19191f;font-size:15px}.card{fill:#f5f3ef;stroke:#cbc5d2}.note{font-size:12px}.heading{fill:#5b35b1;font-size:21px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f5f1f8}.card{fill:#101014;stroke:#3d3053}.heading{fill:#bda5ff}}</style>
+<rect class="card" x="1" y="1" width="638" height="428" rx="12"/>
 <text class="heading" x="24" y="37">Source-code composition</text>
-<circle cx="30" cy="67" r="6" fill="#A97BFF"/><text x="48" y="72">Kotlin</text><text x="610" y="72" text-anchor="end">47.0%</text>
-<circle cx="30" cy="97" r="6" fill="#f1e05a"/><text x="48" y="102">JavaScript</text><text x="610" y="102" text-anchor="end">27.7%</text>
-<circle cx="30" cy="127" r="6" fill="#a78bfa"/><text x="48" y="132">PLpgSQL</text><text x="610" y="132" text-anchor="end">18.5%</text>
-<circle cx="30" cy="157" r="6" fill="#3572A5"/><text x="48" y="162">Python</text><text x="610" y="162" text-anchor="end">2.6%</text>
-<circle cx="30" cy="187" r="6" fill="#3178c6"/><text x="48" y="192">TypeScript</text><text x="610" y="192" text-anchor="end">1.8%</text>
-<circle cx="30" cy="217" r="6" fill="#663399"/><text x="48" y="222">CSS</text><text x="610" y="222" text-anchor="end">1.1%</text>
-<circle cx="30" cy="247" r="6" fill="#a78bfa"/><text x="48" y="252">PowerShell</text><text x="610" y="252" text-anchor="end">1.0%</text>
-<circle cx="30" cy="277" r="6" fill="#e34c26"/><text x="48" y="282">HTML</text><text x="610" y="282" text-anchor="end">0.3%</text>
-<text x="24" y="342" font-size="12">Language distribution across selected repositories.</text></svg>
+<defs><clipPath id="bar"><rect x="24" y="58" width="592" height="14" rx="7"/></clipPath></defs>
+<rect class="segment" x="24.000000000" y="58" width="278.053615593" height="14" fill="#A97BFF" clip-path="url(#bar)"><title>Kotlin</title></rect>
+<rect class="segment" x="302.053615593" y="58" width="163.726331443" height="14" fill="#f1e05a" clip-path="url(#bar)"><title>JavaScript</title></rect>
+<rect class="segment" x="465.779947037" y="58" width="109.766244920" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PLpgSQL</title></rect>
+<rect class="segment" x="575.546191957" y="58" width="15.904053377" height="14" fill="#3572A5" clip-path="url(#bar)"><title>Python</title></rect>
+<rect class="segment" x="591.450245334" y="58" width="10.407031579" height="14" fill="#3178c6" clip-path="url(#bar)"><title>TypeScript</title></rect>
+<rect class="segment" x="601.857276913" y="58" width="6.377981184" height="14" fill="#663399" clip-path="url(#bar)"><title>CSS</title></rect>
+<rect class="segment" x="608.235258098" y="58" width="5.726824497" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PowerShell</title></rect>
+<rect class="segment" x="613.962082594" y="58" width="2.037917406" height="14" fill="#e34c26" clip-path="url(#bar)"><title>HTML</title></rect>
+<circle cx="30" cy="103" r="6" fill="#A97BFF"/><text x="48" y="108">Kotlin</text><text x="610" y="108" text-anchor="end">47.0%</text>
+<circle cx="30" cy="135" r="6" fill="#f1e05a"/><text x="48" y="140">JavaScript</text><text x="610" y="140" text-anchor="end">27.6%</text>
+<circle cx="30" cy="167" r="6" fill="#a78bfa"/><text x="48" y="172">PLpgSQL</text><text x="610" y="172" text-anchor="end">18.5%</text>
+<circle cx="30" cy="199" r="6" fill="#3572A5"/><text x="48" y="204">Python</text><text x="610" y="204" text-anchor="end">2.7%</text>
+<circle cx="30" cy="231" r="6" fill="#3178c6"/><text x="48" y="236">TypeScript</text><text x="610" y="236" text-anchor="end">1.8%</text>
+<circle cx="30" cy="263" r="6" fill="#663399"/><text x="48" y="268">CSS</text><text x="610" y="268" text-anchor="end">1.1%</text>
+<circle cx="30" cy="295" r="6" fill="#a78bfa"/><text x="48" y="300">PowerShell</text><text x="610" y="300" text-anchor="end">1.0%</text>
+<circle cx="30" cy="327" r="6" fill="#e34c26"/><text x="48" y="332">HTML</text><text x="610" y="332" text-anchor="end">0.3%</text>
+<text x="24" y="402" class="note">Language distribution across selected repositories.</text></svg>
