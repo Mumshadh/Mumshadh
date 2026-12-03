@@ -1,169 +1,86 @@
-
 <div align="center">
-  <img src="github-banner.png" alt="Mumshadh Deenoori - Software Engineering Student" width="100%" />
-</div>
+  <img src="github-banner.png" alt="Mumshadh Deenoori — Software Engineering undergraduate" width="100%" />
 
-<div align="center">
+# Mumshadh Deenoori
 
-# Hi, I'm Mumshadh Deenoori 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=18&amp;duration=3500&amp;pause=1200&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=600&amp;height=40&amp;lines=Software+Engineering+Undergraduate;Android%2C+Web+and+Backend+Development;Software+with+a+Creative+Perspective" alt="Software Engineering undergraduate · Android, web and backend development · Software with a creative perspective" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=1000&height=50&lines=Software+Engineering+Undergraduate;Aspiring+Software+Engineer;Interested+in+Application+Development;Always+Learning+and+Building" alt="Typing SVG" />
+**Open to a software engineering internship of six months or longer.**
 
-</div>
-
----
-
-<h2 align="center">ABOUT ME</h2>
-
-<p align="center">
-  I'm a third-year <strong>Software Engineering undergraduate</strong>
-  at The Open University of Sri Lanka.
-  <br><br>
-  I'm interested in application development, database management,
-  and networking. I enjoy building practical software projects,
-  exploring new technologies, and continuously developing my skills.
-</p>
-
-<h2 align="center">EDUCATION</h2>
-
-<div align="center">
-
-**Bachelor of Software Engineering (Honours)**
-
-The Open University of Sri Lanka
-
-*November 2023 – Present*
+[Portfolio](https://mumshadh.github.io/mumshadh-portfolio/) · [LinkedIn](https://www.linkedin.com/in/mumshadh-deenoori-a26651315/) · [CV](https://mumshadh.github.io/mumshadh-portfolio/Mumshadh_Deenoori_Master_CV.pdf) · [Email](mailto:jmmumshadhdeenoori@gmail.com)
 
 </div>
 
----
+I'm a third-year Software Engineering undergraduate at **The Open University of Sri Lanka**, interested in application development, backend systems, databases and thoughtful software design. My work brings together practical engineering and a creative interest in how people experience software.
 
-<h2 align="center">TECHNICAL SKILLS</h2>
+**Bachelor of Software Engineering (Honours)**<br />
+The Open University of Sri Lanka · November 2023 – Present
 
-<h3 align="center">Programming Languages</h3>
+## Selected work
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python&theme=dark" alt="Java, JavaScript and Python" />
-</p>
+### 01 / CrewConnect
 
-<h3 align="center">Development</h3>
+**Personal Android application · In development · Private source**<br />
+Kotlin · Jetpack Compose · MVVM · Supabase · PostgreSQL
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,androidstudio&theme=dark" alt="React and Android Studio" />
-</p>
+An application for filmmakers and creative professionals to build profiles, discover collaborators and share work.
 
-<h3 align="center">Databases & Tools</h3>
+- **Implemented:** authentication and member eligibility, profile onboarding and editing, a community feed with text and image posts, member search, follow and block, and profile photo management.
+- **Engineering:** row-level security, authenticated private media, encrypted sessions, account-scoped caching for supported features, pagination and automated/manual verification.
+- **Planned:** project collaboration and recruitment, messaging, notifications, and reporting/moderation. Development and acceptance testing are ongoing.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,git,github,figma&theme=dark" alt="MySQL, SQLite, Git, GitHub and Figma" />
-</p>
+[Explore the case study →](https://mumshadh.github.io/mumshadh-portfolio/projects/crewconnect/)
 
-<h3 align="center">Networking</h3>
+### 02 / MiniMates
 
-<p align="center">
-  <strong>Cisco Packet Tracer</strong> &nbsp; • &nbsp;
-  <strong>MQTT</strong>
-</p>
+**Completed academic group project · UI/UX Designer and Frontend Developer**<br />
+React · Tailwind CSS · Vite
 
----
+A preschool management web application with dedicated interfaces for administrators, teachers and students.
 
-<h2 align="center">GITHUB STATISTICS</h2>
+**My contribution:** designed interfaces and user experiences, translated design concepts into functional screens, contributed to frontend development and collaborated with the group. **The wider team** delivered role-based dashboards, student and teacher management, attendance, assignments and progress tracking, supported by a Node.js/Express backend and PostgreSQL.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Mumshadh/Mumshadh/main/metrics.svg" alt="GitHub Metrics" width="75%" />
-  <br />
-  <img src="languages.svg" alt="Detected source-code composition across selected repositories, not programming proficiency" width="75%" />
-</div>
+[Explore the case study →](https://mumshadh.github.io/mumshadh-portfolio/projects/minimates/)
 
----
+### 03 / Developer Portfolio
 
-<h2 align="center">FEATURED PROJECTS</h2>
+**Completed personal project · Publicly deployed**<br />
+React · JavaScript · Vite · CSS · Motion
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center">01. CrewConnect</h3>
-      <p align="center"><strong>Android Application</strong></p>
-      <p align="center"><em>In Development</em></p>
-      <p>
-        An Android application designed to help aspiring filmmakers
-        and creative professionals connect, collaborate, showcase
-        their work, and discover creative opportunities.
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">02. MiniMates</h3>
-      <p align="center"><strong>Web Application</strong></p>
-      <p align="center"><em>Academic Group Project</em></p>
-      <p>
-        A preschool management web application developed for
-        Sussex College, Anuradhapura, as part of the
-        Software Design in Group subject.
-      </p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center">03. Portfolio</h3>
-      <p align="center"><strong>React · JavaScript</strong></p>
-      <p align="center"><em>Personal Project</em></p>
-      <p>
-        My personal portfolio website, showcasing my background,
-        technical skills, and software development projects.
-      </p>
-      <p align="center">
-        <a href="https://mumshadh.github.io/mumshadh-portfolio/">
-          Visit Portfolio ↗
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+A responsive portfolio with light and dark themes and interactive project case studies. A cinematic purple visual identity connects the engineering work with my creative interests.
 
----
+[Live website →](https://mumshadh.github.io/mumshadh-portfolio/) · [Public repository](https://github.com/Mumshadh/mumshadh-portfolio)
 
-<h2 align="center">CURRENTLY EXPLORING</h2>
+## Technical toolkit
 
-<p align="center">
-  Building practical projects and strengthening my software development skills.
-</p>
+Practical experience through personal and academic projects; the tools below describe what I work with.
 
-<div align="center">
+<img src="https://skillicons.dev/icons?i=kotlin,java,js,python,react,postgres,supabase,git,androidstudio,docker,figma&amp;perline=6" alt="Kotlin, Java, JavaScript, Python, React, PostgreSQL, Supabase, Git, Android Studio, Docker and Figma" width="300" />
 
-| FOCUS AREA | CURRENT DIRECTION |
-|:---|:---|
-| Application Development | Improving React and JavaScript |
-| Android Development | Developing CrewConnect |
-| Database Management | Strengthening SQL and database skills |
-| Professional Growth | Preparing for a Software Engineering Internship |
+- **Programming:** Kotlin, Java, JavaScript, Python, SQL
+- **Mobile:** Android SDK, Jetpack Compose, Material 3, MVVM
+- **Web:** React, HTML, CSS, Tailwind CSS, Vite
+- **Backend & databases:** Supabase, PostgreSQL, MySQL, SQLite, REST APIs, Edge Functions
+- **Testing & QA:** JUnit, Postman, JMeter, Selenium IDE, Android instrumentation testing
+- **Development tools:** Git, GitHub, Android Studio, VS Code, Gradle, Docker
+- **Design:** Figma, UI/UX design
+- **Networking & IoT:** Cisco Packet Tracer, MQTT, ESP32
+- **AI-assisted development:** ChatGPT, OpenAI Codex, Claude — structured prompting, debugging, documentation and output verification
 
-</div>
+## Currently exploring
 
----
+Native Android applications, secure backend integration and relational databases, modern web development, software architecture and automated testing. I also use AI-assisted software engineering with deliberate output verification.
 
-<h2 align="center">LET'S CONNECT</h2>
+## GitHub activity & source composition
 
-<p align="center">
-  Always interested in connecting with developers,
-  learning from others, and exploring new opportunities.
-</p>
+<img src="metrics.svg" alt="Public GitHub activity statistics" width="480" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mumshadh-deenoori-a26651315/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Mumshadh">
-    <img src="https://img.shields.io/badge/GitHub-Follow-A78BFA?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://mumshadh.github.io/mumshadh-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-A78BFA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+<img src="languages.svg" alt="Detected source-code composition across selected repositories; not programming proficiency" width="640" />
 
-<br>
+Language statistics aggregate detected source-code bytes across selected repositories. They describe composition, not programming proficiency or individual authorship.
 
-<p align="center">
-  <em>Dream Big · Code Better · Keep Creating.</em>
-</p>
+## Get in touch
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mumshadh&label=PROFILE%20VIEWS&color=A78BFA&style=flat" alt="Profile views" />
-</p>
+For software engineering internship opportunities of **six months or longer**, contact me by [email](mailto:jmmumshadhdeenoori@gmail.com) or [LinkedIn](https://www.linkedin.com/in/mumshadh-deenoori-a26651315/). You can also explore my [portfolio](https://mumshadh.github.io/mumshadh-portfolio/) and [public CV](https://mumshadh.github.io/mumshadh-portfolio/Mumshadh_Deenoori_Master_CV.pdf).
+
+<img src="https://komarev.com/ghpvc/?username=Mumshadh&amp;label=PROFILE%20VIEWS&amp;color=A78BFA&amp;style=flat" alt="Profile views" />

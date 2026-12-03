@@ -1,4 +1,4 @@
-﻿import tempfile
+import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -7,6 +7,24 @@ import xml.etree.ElementTree as ET
 from scripts.generate_languages import aggregate, rows, render, generate, repositories
 
 class LanguagesTests(unittest.TestCase):
+    def test_bar_uses_unrounded_byte_proportions(self):
+        root = ET.fromstring(render({'Java': 9999, 'Python': 1}))
+        segments = root.findall('.//{http://www.w3.org/2000/svg}rect[@class="segment"]')
+        self.assertEqual(len(segments), 2)
+        self.assertAlmostEqual(sum(float(s.attrib['width']) for s in segments), 592)
+        self.assertAlmostEqual(float(segments[1].attrib['width']), 592 / 10000)
+        self.assertAlmostEqual(float(segments[1].attrib['x']), 24 + float(segments[0].attrib['width']))
+        self.assertIn('&lt;0.1%', render({'Java': 9999, 'Python': 1}))
+
+    def test_bar_other_and_themes(self):
+        svg = render({str(i): i + 1 for i in range(12)})
+        root = ET.fromstring(svg)
+        segments = root.findall('.//{http://www.w3.org/2000/svg}rect[@class="segment"]')
+        self.assertEqual(len(segments), 9)
+        self.assertAlmostEqual(float(segments[-1].attrib['width']), 592 * 10 / 78)
+        self.assertIn('prefers-color-scheme:dark', svg)
+        self.assertIn('not programming proficiency', svg)
+
     def test_aggregation(self):
         self.assertEqual(aggregate([{'Java': 2}, {}, {'Java': 3, 'Python': 5}]), {'Java': 5, 'Python': 5})
     def test_percentages_sort_and_other(self):

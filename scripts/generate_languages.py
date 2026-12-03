@@ -1,4 +1,4 @@
-﻿"""Aggregate selected GitHub language endpoints without logging repository details."""
+"""Aggregate selected GitHub language endpoints without logging repository details."""
 import json
 import os
 from pathlib import Path
@@ -50,10 +50,14 @@ def aggregate(payloads):
         raise ValueError('No detected languages')
     return totals
 
-def rows(totals):
+def distribution(totals):
     ordered = sorted(totals.items(), key=lambda item: (-item[1], item[0]))
     if len(ordered) > 8:
         ordered = ordered[:8] + [('Other', sum(v for _, v in ordered[8:]))]
+    return ordered
+
+def rows(totals):
+    ordered = distribution(totals)
     total = sum(totals.values())
     # Largest remainder rounding makes the displayed percentages sum to 100.0.
     units = [v * 1000 // total for _, v in ordered]
@@ -64,17 +68,24 @@ def rows(totals):
 
 def render(totals):
     data = rows(totals)
-    height = 130 + 30 * len(data)
+    height = 174 + 32 * len(data)
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="640" height="{height}" viewBox="0 0 640 {height}" role="img" aria-labelledby="title desc">',
         '<title id="title">Detected source-code composition</title><desc id="desc">Aggregate language byte counts across selected repositories, not programming proficiency.</desc>',
-        '<style>text{font-family:system-ui,sans-serif;fill:#24292f;font-size:14px}.card{fill:#ffffff;stroke:#8250df}.heading{fill:#6e40c9;font-size:21px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f0f3f6}.card{fill:#0d1117;stroke:#a78bfa}.heading{fill:#c4b5fd}}</style>',
+        '<style>text{font-family:system-ui,sans-serif;fill:#19191f;font-size:15px}.card{fill:#f5f3ef;stroke:#cbc5d2}.note{font-size:12px}.heading{fill:#5b35b1;font-size:21px;font-weight:600}@media(prefers-color-scheme:dark){text{fill:#f5f1f8}.card{fill:#101014;stroke:#3d3053}.heading{fill:#bda5ff}}</style>',
         f'<rect class="card" x="1" y="1" width="638" height="{height-2}" rx="12"/>',
         '<text class="heading" x="24" y="37">Source-code composition</text>']
+    parts.append('<defs><clipPath id="bar"><rect x="24" y="58" width="592" height="14" rx="7"/></clipPath></defs>')
+    offset = 24.0
+    total = sum(totals.values())
+    for name, size in distribution(totals):
+        width = 592 * size / total
+        parts.append(f'<rect class="segment" x="{offset:.9f}" y="58" width="{width:.9f}" height="14" fill="{COLORS.get(name, "#a78bfa")}" clip-path="url(#bar)"><title>{escape(name)}</title></rect>')
+        offset += width
     for i, (name, percent) in enumerate(data):
-        y = 72 + i * 30
+        y = 108 + i * 32
         label = '&lt;0.1' if percent == 0 else f'{percent:.1f}'
         parts.append(f'<circle cx="30" cy="{y-5}" r="6" fill="{COLORS.get(name, "#a78bfa")}"/><text x="48" y="{y}">{escape(name)}</text><text x="610" y="{y}" text-anchor="end">{label}%</text>')
-    parts.append(f'<text x="24" y="{height-28}" font-size="12">Detected source-code composition, not programming proficiency.</text></svg>')
+    parts.append(f'<text x="24" y="{height-28}" class="note">Detected source-code composition, not programming proficiency.</text></svg>')
     return '\n'.join(parts) + '\n'
 
 def generate(destination, selection, token, getter=fetch):

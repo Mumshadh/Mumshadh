@@ -44,4 +44,9 @@ jobs:
           config_animations: no
           config_timezone: Asia/Colombo
           extras_css: |
-            h1, h2, h3 { color: #a78bfa !important; }
+            svg { color: #504c5a; }
+            h1, h2, h3 { color: #5b35b1 !important; }
+            @media (prefers-color-scheme: dark) {
+              svg { color: #b5adbf; }
+              h1, h2, h3 { color: #bda5ff !important; }
+            }
