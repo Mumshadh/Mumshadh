@@ -4,14 +4,14 @@
 <rect class="card" x="1" y="1" width="638" height="428" rx="12"/>
 <text class="heading" x="24" y="37">Source-code composition</text>
 <defs><clipPath id="bar"><rect x="24" y="58" width="592" height="14" rx="7"/></clipPath></defs>
-<rect class="segment" x="24.000000000" y="58" width="278.053615593" height="14" fill="#A97BFF" clip-path="url(#bar)"><title>Kotlin</title></rect>
-<rect class="segment" x="302.053615593" y="58" width="163.726331443" height="14" fill="#f1e05a" clip-path="url(#bar)"><title>JavaScript</title></rect>
-<rect class="segment" x="465.779947037" y="58" width="109.766244920" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PLpgSQL</title></rect>
-<rect class="segment" x="575.546191957" y="58" width="15.904053377" height="14" fill="#3572A5" clip-path="url(#bar)"><title>Python</title></rect>
-<rect class="segment" x="591.450245334" y="58" width="10.407031579" height="14" fill="#3178c6" clip-path="url(#bar)"><title>TypeScript</title></rect>
-<rect class="segment" x="601.857276913" y="58" width="6.377981184" height="14" fill="#663399" clip-path="url(#bar)"><title>CSS</title></rect>
-<rect class="segment" x="608.235258098" y="58" width="5.726824497" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PowerShell</title></rect>
-<rect class="segment" x="613.962082594" y="58" width="2.037917406" height="14" fill="#e34c26" clip-path="url(#bar)"><title>HTML</title></rect>
+<rect class="segment" x="24.000000000" y="58" width="278.057070659" height="14" fill="#A97BFF" clip-path="url(#bar)"><title>Kotlin</title></rect>
+<rect class="segment" x="302.057070659" y="58" width="163.728365890" height="14" fill="#f1e05a" clip-path="url(#bar)"><title>JavaScript</title></rect>
+<rect class="segment" x="465.785436549" y="58" width="109.767608865" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PLpgSQL</title></rect>
+<rect class="segment" x="575.553045414" y="58" width="15.896894867" height="14" fill="#3572A5" clip-path="url(#bar)"><title>Python</title></rect>
+<rect class="segment" x="591.449940281" y="58" width="10.407160896" height="14" fill="#3178c6" clip-path="url(#bar)"><title>TypeScript</title></rect>
+<rect class="segment" x="601.857101177" y="58" width="6.378060437" height="14" fill="#663399" clip-path="url(#bar)"><title>CSS</title></rect>
+<rect class="segment" x="608.235161614" y="58" width="5.726895658" height="14" fill="#a78bfa" clip-path="url(#bar)"><title>PowerShell</title></rect>
+<rect class="segment" x="613.962057271" y="58" width="2.037942729" height="14" fill="#e34c26" clip-path="url(#bar)"><title>HTML</title></rect>
 <circle cx="30" cy="103" r="6" fill="#A97BFF"/><text x="48" y="108">Kotlin</text><text x="610" y="108" text-anchor="end">47.0%</text>
 <circle cx="30" cy="135" r="6" fill="#f1e05a"/><text x="48" y="140">JavaScript</text><text x="610" y="140" text-anchor="end">27.6%</text>
 <circle cx="30" cy="167" r="6" fill="#a78bfa"/><text x="48" y="172">PLpgSQL</text><text x="610" y="172" text-anchor="end">18.5%</text>
